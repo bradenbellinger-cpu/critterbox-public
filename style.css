@@ -1,28 +1,43 @@
-:root {
-  --bg: #fff8ec;
-  --text: #2b1d12;
-  --muted: #6b5848;
-  --accent: #f08c1e;
-  --card: #ffffff;
+/* Critterbox site: lofi night bedroom colours and the Pixelify Sans pixel font (SIL OFL, see PixelifySans-OFL.txt). */
+@font-face {
+  font-family: "Pixelify Sans";
+  src: url("PixelifySans.ttf") format("truetype");
+  font-display: swap;
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #1d1712; --text: #f6ede4; --muted: #b9a898; --accent: #ffa64a; --card: #2a221b; }
+:root {
+  --bg: #3d3557;
+  --wall: #433b5f;
+  --text: #f5ebe1;
+  --muted: #cfc3dd;
+  --accent: #ffd27a;
+  --pink: #e999ad;
+  --ink: #3a2333;
+  --card: #f5ebe1;
 }
 * { box-sizing: border-box; }
 body {
   margin: 0;
-  background: var(--bg);
+  background: repeating-linear-gradient(90deg, var(--bg) 0 18px, var(--wall) 18px 36px);
   color: var(--text);
   font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
-main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
-header { display: flex; align-items: center; gap: 14px; margin-bottom: 24px; }
-header img { width: 56px; height: 56px; border-radius: 13px; }
-header a { color: inherit; text-decoration: none; font-weight: 700; font-size: 22px; }
-nav { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 28px; font-size: 15px; }
+main { max-width: 760px; margin: 0 auto; padding: 32px 16px 64px; }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 20px; }
+header img { width: 56px; height: 56px; image-rendering: pixelated; border: 3px solid var(--ink); }
+header a, h1, h2, h3, nav, .pixel { font-family: "Pixelify Sans", monospace; }
+header a { color: var(--text); text-decoration: none; font-weight: 700; font-size: 26px; letter-spacing: 1px; }
+nav { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 28px; font-size: 17px; }
 a { color: var(--accent); }
-h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; }
-h2 { font-size: 20px; margin: 28px 0 8px; }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 10px; }
+h2 { font-size: 22px; margin: 30px 0 8px; color: var(--accent); }
+h3 { font-size: 18px; margin: 20px 0 4px; }
 .muted { color: var(--muted); font-size: 15px; }
-.card { background: var(--card); border-radius: 16px; padding: 20px; margin: 20px 0; }
+.card {
+  background: var(--card); color: var(--ink); padding: 18px 20px; margin: 22px 0;
+  border: 4px solid var(--ink); box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35);
+}
+.card a { color: #8d4a63; }
+.art { width: 100%; image-rendering: pixelated; border: 4px solid var(--ink); box-shadow: 6px 6px 0 rgba(0, 0, 0, 0.35); display: block; }
+.shots { display: flex; gap: 16px; flex-wrap: wrap; margin: 22px 0; }
+.shots img { width: calc(50% - 8px); min-width: 220px; border: 4px solid var(--ink); border-radius: 18px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; }

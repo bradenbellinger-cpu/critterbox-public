@@ -1,7 +1,19 @@
 # Critterbox website
 
-Public website for Critterbox, a free iPhone virtual pet app: home, support, privacy policy and terms of use.
-These pages are the support and privacy links for the App Store listing.
+Public website for Critterbox, a free iPhone virtual pet app: a tiny pixel pet (cat, dog, bunny or panda, with
+4 fur colours and an accessory each) living in a cozy lofi night bedroom. The site has the home page, support,
+privacy policy and terms of use; these pages are the support and privacy links for the App Store listing.
+
+The look matches the app: lofi night-room colours and the Pixelify Sans pixel font.
+
+| File | What it is |
+|---|---|
+| `index.html` | Home page with the room art, two app screenshots and the pet line-up |
+| `support.html`, `privacy.html`, `terms.html` | Support FAQ, Privacy Policy, Terms of Use |
+| `style.css` | Site styling |
+| `icon.png`, `room.png`, `pets.png` | Original pixel art made for Critterbox (owned by Braden) |
+| `screen-home.png`, `screen-adopt.png` | Screenshots from the app's own UI test |
+| `PixelifySans.ttf`, `PixelifySans-OFL.txt` | Pixelify Sans font, SIL Open Font License 1.1 (free for commercial use) |
 
 The source of these pages lives in the private `critterbox-app` repo (`website/` folder); this repo holds the
 published copy. Contact: see support.html.
