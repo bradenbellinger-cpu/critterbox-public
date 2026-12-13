@@ -1,18 +1,23 @@
-# CritterBox cheat sheet (build 9)
+# CritterBox cheat sheet (build 11)
 
 Taken from the app's code, so it matches the game exactly.
 
 ## How the game works
-- **Drag sideways** on the picture to look around. Each map is about 2.5 screens wide. From build 9 you can also
+- **Drag sideways** on the picture to look around (the view stays where you leave it). Each map is about 2.5 screens wide. From build 9 you can also
   tap the **◀ ▶ arrows** at the sides.
 - **Tap a thing** and your pet walks over and reacts. Each new thing you find raises the count under your pet's name
   (like "3/6 found"). From build 9, tap that count to see what's left.
 - **Finish a map** (find every thing in it) to open the door to the next map and unlock a new song.
-  The free path is Bedroom → Sunset Town → Rainy Café → Bookshop → Firefly Park.
-  The Rooftop and the Seaside are CritterBox Plus maps.
+  The free path is Bedroom → Sunset Town → Rainy Café → Bookshop → Firefly Park → Ramen Corner → Bean Roastery →
+  Night Laundry → Vinyl Den → Rainy Station. The Rooftop and the Seaside are CritterBox Plus maps.
+- **Idle mode** (button under the header, from build 11): your pet wanders around the map on its own and does things
+  (reads, naps, stargazes, sips cocoa, digs through records, splashes in puddles...) while the camera follows it.
+  It keeps the screen on, so you can leave it running while you work or study. Tap it again to stop.
+- **Hide UI** (from build 11): hides the header and the buttons so the whole screen is the map. Tap **Show UI** at the
+  top right to bring them back. Idle mode and Hide UI together make a lofi screen to keep you company.
 - **Levels:** finding a thing gives 20 XP, finishing a map 50 XP. Feeding, playing, brushing and treats give 5 XP,
   a pat 1 XP (once every 20 seconds), talking 3 XP, a poem or rap 5 XP, and a 25-minute focus session in Chill mode
-  30 XP. Levels need 60, 180, 360, 600 and 900 XP. Finishing each map gives enough XP for the next one's level,
+  30 XP. Levels need 60, 180, 360, 600, 900, 1300, 1800 and 2400 XP. Finishing each map gives enough XP for the next one's level,
   so you never need to grind.
 - **Sparkles** are collectibles (story pictures, paintings, photos, letters, clues). **They are timed:** one sparkle
   shows in a map at a time. Once you collect it, the next one in that map appears **4 minutes** later. The first one in a
@@ -84,10 +89,72 @@ Sparkles here: 13 (1 story picture, 1 love letter, 3 of Bao's clues, 4 paintings
 | 5 | Second lamp | Lamp post on the right |
 | 6 | Pond | Blue pond on the right |
 
-The gate at the far right leads to the Rooftop (CritterBox Plus).
+From build 11 the gate at the far right leads to **Ramen Corner**, and finishing the park unlocks the song
+**Ramen Steam**.
 Sparkles here: 20 (7 story pictures, 2 love letters, 2 of Pebble's letters, 1 of Bao's clues, 4 paintings, 4 photos).
 
-## 6. Rooftop (CritterBox Plus, 5 to find, level 3)
+## 6. Ramen Corner (6 to find, level 5)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Rainy window | Window on the left with rain on the glass |
+| 2 | Menu tags | Row of little paper tags high on the wall in the middle |
+| 3 | Ramen bowl | The middle bowl on the counter |
+| 4 | Big soup pot | Silver pot on the stove behind the counter |
+| 5 | Paper lantern | Red lantern hanging on the right |
+| 6 | Lucky cat | White cat on the little shelf, right of the pot |
+
+Unlocks: the right door opens to **Bean Roastery**, and the song **Roastery Morning**.
+
+## 7. Bean Roastery (6 to find, level 6)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Copper roaster | Big copper drum on the far left |
+| 2 | Bean sacks | Stacked sacks right of the roaster |
+| 3 | Arched window | The sunny windows in the middle |
+| 4 | Monstera | Big leafy plant right of the windows |
+| 5 | Espresso machine | Chrome machine on the bar |
+| 6 | Pour-over stand | Two little drippers right of the machine |
+
+Unlocks: the right door opens to **Night Laundry**, and the song **Spin Cycle**.
+
+## 8. Night Laundry (6 to find, level 6)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Notice board | Cork board high on the left |
+| 2 | Neon heart | Pink neon heart on the wall |
+| 3 | Washing machine | The fourth washer from the left |
+| 4 | Rainy window | Window on the right |
+| 5 | Folding table | Table with towels under the window |
+| 6 | Snack machine | Red machine on the far right |
+
+Unlocks: the right door opens to **Vinyl Den**, and the song **Crate Digging**.
+
+## 9. Vinyl Den (6 to find, level 7)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Record wall | Colourful record sleeves on the left wall |
+| 2 | Record crates | Wooden crates on the floor under the wall |
+| 3 | Turntable | Record player on the stand in the middle (changes the song) |
+| 4 | Big speaker | Tall black speaker right of the turntable |
+| 5 | Neon record | Glowing teal circle high on the wall |
+| 6 | Counter | Shop counter with the till on the right |
+
+Unlocks: the right door opens to **Rainy Station**, and the song **Last Train**.
+
+## 10. Rainy Station (6 to find, level 7)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Platform bench | Bench on the left |
+| 2 | Drink machine | Blue machine left of the middle |
+| 3 | Timetable | Glowing board hanging from the roof |
+| 4 | Puddle | Puddle on the platform, under the timetable |
+| 5 | Platform lamp | Lamp post right of the timetable |
+| 6 | Last train | The back of the train on the far right (not its open door) |
+
+The train's open door leads to the Rooftop (CritterBox Plus). The stairs on the left go back to Vinyl Den.
+The new places have no sparkles yet.
+
+## 11. Rooftop (CritterBox Plus, 5 to find, level 3)
 | # | Tap | Where |
 |---|---|---|
 | 1 | Water tower | Wooden tower on the far left |
@@ -96,9 +163,9 @@ Sparkles here: 20 (7 story pictures, 2 love letters, 2 of Pebble's letters, 1 of
 | 4 | Moon | The moon, top right |
 | 5 | Fairy lights | Lights along the fence, right side |
 
-The stairs at the far right lead down to the Seaside. Sparkles here: 7 (4 paintings, 3 photos).
+The door on the left goes to Rainy Station; the stairs at the far right lead down to the Seaside. Sparkles here: 7 (4 paintings, 3 photos).
 
-## 7. Seaside (CritterBox Plus, 7 to find, level 4)
+## 12. Seaside (CritterBox Plus, 7 to find, level 4)
 | # | Tap | Where |
 |---|---|---|
 | 1 | Beach hut | Striped hut on the left |
@@ -113,7 +180,9 @@ Sparkles here: 9 (5 pages of Biscuit's logbook, 3 paintings, 1 photo).
 
 ## Songs
 Rainy Room (from the start), Sunset Town (finish the Bedroom), Café Window (finish Sunset Town),
-Quiet Pages (finish the Café), Firefly Park (finish the Bookshop). Plus adds Rooftop Stars, Sea Breeze,
+Quiet Pages (finish the Café), Firefly Park (finish the Bookshop), Ramen Steam (finish the Park), Roastery Morning
+(finish Ramen Corner), Spin Cycle (finish the Roastery), Crate Digging (finish the Laundry) and Last Train (finish
+Vinyl Den). Plus adds Rooftop Stars, Sea Breeze,
 Snow Day and Midnight Tea. Pick any unlocked song in the Map screen; tapping the radio skips to the next one.
 
 ## The story
