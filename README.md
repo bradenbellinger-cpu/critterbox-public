@@ -2,7 +2,7 @@
 
 Public website for Critterbox, a free iPhone virtual pet app: a tiny pixel pet (cat, dog, bunny or panda, with
 4 fur colours and an accessory each) living in a cozy lofi night bedroom. The site has the home page, support,
-privacy policy and terms of use; these pages are the support and privacy links for the App Store listing.
+privacy policy and terms of use, plus a game [cheat sheet](CHEATSHEET.md); these pages are the support and privacy links for the App Store listing.
 
 The look matches the app: lofi night-room colours and the Pixelify Sans pixel font.
 
@@ -10,6 +10,7 @@ The look matches the app: lofi night-room colours and the Pixelify Sans pixel fo
 |---|---|
 | `index.html` | Home page with the room art, two app screenshots and the pet line-up |
 | `support.html`, `privacy.html`, `terms.html` | Support FAQ, Privacy Policy, Terms of Use |
+| `CHEATSHEET.md` | Where to find every thing in every map, how sparkles and levels work |
 | `style.css` | Site styling |
 | `icon.png`, `room.png`, `pets.png` | Original pixel art made for Critterbox (owned by Braden) |
 | `screen-home.png`, `screen-adopt.png` | Screenshots from the app's own UI test |
