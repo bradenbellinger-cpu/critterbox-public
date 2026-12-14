@@ -12,7 +12,7 @@ Taken from the app's code, so it matches the game exactly. The sparkle counts in
   Night Laundry → Vinyl Den → Rainy Station → Skyline Car → Neon Alley → Starlight Club → Lantern Street → Arcade →
   The Hearth → Old Bun's Bakery → Mochi's Garden → Playground → Basketball Court → Pond → Forest → Rock Cave → Harbour.
   The Rooftop and the Seaside are CritterBox Plus maps.
-- **Idle mode** (button under the header): from build 15 it plays a slow movie. Your pet walks the world on its own,
+- **Story mode** (button under the header): from build 15 it plays a slow movie. Your pet walks the world on its own,
   finds every hidden thing and sparkle in story order, and each find shows on screen for about 10 seconds (tap the card to
   open it). Short scenes with title cards and friends play between finds. The whole story takes about 30 hours of idle
   time and picks up where it left off. Between finds your pet does little things and says encouraging lines to you.
@@ -20,7 +20,7 @@ Taken from the app's code, so it matches the game exactly. The sparkle counts in
 - **Friends** (from build 15): other pets live around the world. Meeting one in the idle movie adds its look to the
   **Pet collection** in Edit pet, so you can give your own pet that look.
 - **Hide UI** (from build 11): hides the header and the buttons so the whole screen is the map. Tap **Show UI** at the
-  top right to bring them back. Idle mode and Hide UI together make a lofi screen to keep you company.
+  top right to bring them back. Story mode and Hide UI together make a lofi screen to keep you company.
 - **Levels:** finding a thing gives 20 XP, finishing a map 50 XP. Feeding, playing, brushing and treats give 5 XP,
   a pat 1 XP (once every 20 seconds), talking 3 XP, a poem or rap 5 XP, and a 25-minute focus session in Chill mode
   30 XP. Levels need 60, 180, 360, 600, 900, 1300, 1800 and 2400 XP. Finishing each map gives enough XP for the next one's level,
@@ -159,7 +159,7 @@ Unlocks: the right door opens to **Rainy Station**, and the song **Last Train**.
 
 The Last train now leads into the **Skyline Car**. The stairs on the left go back to Vinyl Den.
 From build 15, the places from Ramen Corner on hold Clover's letters, lost tapes, lore pages and special finds.
-Idle mode finds them all in story order.
+Story mode finds them all in story order.
 
 ## 11. Rooftop (CritterBox Plus, 5 to find, level 3)
 | # | Tap | Where |
@@ -378,5 +378,5 @@ Pick any unlocked song in the Map screen; tapping the radio skips to the next on
 
 ## The story
 In the Journal (book icon), collections include "Mochi & Juniper", Clover's letters (9), the lost tapes (17), lore pages,
-special moments (11), Pebble's letters, Biscuit's logbook, paintings and photos. Idle mode finds them all in story order
+special moments (11), Pebble's letters, Biscuit's logbook, paintings and photos. Story mode finds them all in story order
 and plays the story as a slow movie. No spoilers here.
