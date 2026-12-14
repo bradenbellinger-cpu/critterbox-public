@@ -1,6 +1,6 @@
-# CritterBox cheat sheet (build 11)
+# CritterBox cheat sheet (build 15)
 
-Taken from the app's code, so it matches the game exactly.
+Taken from the app's code, so it matches the game exactly. The sparkle counts in the first five places are from build 11.
 
 ## How the game works
 - **Drag sideways** on the picture to look around (the view stays where you leave it). Each map is about 2.5 screens wide. From build 9 you can also
@@ -9,10 +9,16 @@ Taken from the app's code, so it matches the game exactly.
   (like "3/6 found"). From build 9, tap that count to see what's left.
 - **Finish a map** (find every thing in it) to open the door to the next map and unlock a new song.
   The free path is Bedroom → Sunset Town → Rainy Café → Bookshop → Firefly Park → Ramen Corner → Bean Roastery →
-  Night Laundry → Vinyl Den → Rainy Station. The Rooftop and the Seaside are CritterBox Plus maps.
-- **Idle mode** (button under the header, from build 11): your pet wanders around the map on its own and does things
-  (reads, naps, stargazes, sips cocoa, digs through records, splashes in puddles...) while the camera follows it.
+  Night Laundry → Vinyl Den → Rainy Station → Skyline Car → Neon Alley → Starlight Club → Lantern Street → Arcade →
+  The Hearth → Old Bun's Bakery → Mochi's Garden → Playground → Basketball Court → Pond → Forest → Rock Cave → Harbour.
+  The Rooftop and the Seaside are CritterBox Plus maps.
+- **Idle mode** (button under the header): from build 15 it plays a slow movie. Your pet walks the world on its own,
+  finds every hidden thing and sparkle in story order, and each find shows on screen for about 10 seconds (tap the card to
+  open it). Short scenes with title cards and friends play between finds. The whole story takes about 30 hours of idle
+  time and picks up where it left off. Between finds your pet does little things and says encouraging lines to you.
   It keeps the screen on, so you can leave it running while you work or study. Tap it again to stop.
+- **Friends** (from build 15): other pets live around the world. Meeting one in the idle movie adds its look to the
+  **Pet collection** in Edit pet, so you can give your own pet that look.
 - **Hide UI** (from build 11): hides the header and the buttons so the whole screen is the map. Tap **Show UI** at the
   top right to bring them back. Idle mode and Hide UI together make a lofi screen to keep you company.
 - **Levels:** finding a thing gives 20 XP, finishing a map 50 XP. Feeding, playing, brushing and treats give 5 XP,
@@ -151,8 +157,9 @@ Unlocks: the right door opens to **Rainy Station**, and the song **Last Train**.
 | 5 | Platform lamp | Lamp post right of the timetable |
 | 6 | Last train | The back of the train on the far right (not its open door) |
 
-The train's open door leads to the Rooftop (CritterBox Plus). The stairs on the left go back to Vinyl Den.
-The new places have no sparkles yet.
+The Last train now leads into the **Skyline Car**. The stairs on the left go back to Vinyl Den.
+From build 15, the places from Ramen Corner on hold Clover's letters, lost tapes, lore pages and special finds.
+Idle mode finds them all in story order.
 
 ## 11. Rooftop (CritterBox Plus, 5 to find, level 3)
 | # | Tap | Where |
@@ -163,7 +170,8 @@ The new places have no sparkles yet.
 | 4 | Moon | The moon, top right |
 | 5 | Fairy lights | Lights along the fence, right side |
 
-The door on the left goes to Rainy Station; the stairs at the far right lead down to the Seaside. Sparkles here: 7 (4 paintings, 3 photos).
+From build 15 you reach it by the hilltop stairs at the Harbour, and the door on the left goes back there; the
+stairs at the far right lead down to the Seaside. Sparkles here: 7 (4 paintings, 3 photos).
 
 ## 12. Seaside (CritterBox Plus, 7 to find, level 4)
 | # | Tap | Where |
@@ -178,13 +186,197 @@ The door on the left goes to Rainy Station; the stairs at the far right lead dow
 
 Sparkles here: 9 (5 pages of Biscuit's logbook, 3 paintings, 1 photo).
 
+## 13. Skyline Car (6 to find, level 8)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Big window | Left |
+| 2 | Seat 12 | Left |
+| 3 | Hanging straps | Left (high up) |
+| 4 | Route map | Far right (high up) |
+| 5 | Grab pole | Middle |
+| 6 | Announcer | Far right |
+
+Unlocks: the way on to **Neon Alley**, and the song **Neon Rain**.
+Exits: Station, Neon Alley. Friend here: Rook (dog).
+
+## 14. Neon Alley (6 to find, level 8)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Painted mural | Far left |
+| 2 | Paper plane sign | Middle (high up) |
+| 3 | Noodle cart | Middle |
+| 4 | Vending machine | Right |
+| 5 | Neon puddle | Right |
+| 6 | Big screen | Far right (high up) |
+
+Unlocks: the way on to **Starlight Club**, and the song **Mirror Ball**.
+Exits: Skyline Car, Starlight Club. Friend here: Volt (hamster).
+
+## 15. Starlight Club (6 to find, level 8)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Mirror ball | Middle (high up) |
+| 2 | DJ booth | Middle |
+| 3 | Dance floor | Left |
+| 4 | Speakers | Far left |
+| 5 | Juice bar | Right |
+| 6 | Stage lights | Right |
+
+Unlocks: the way on to **Lantern Street**, and the song **Red Lanterns**.
+Exits: Neon Alley, Lantern Street. Friend here: DJ Fizz (fox).
+
+## 16. Lantern Street (6 to find, level 8)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Lantern strings | Middle (high up) |
+| 2 | Tea shop | Far left |
+| 3 | Dumpling shop | Left |
+| 4 | Mooncake shop | Middle |
+| 5 | Wishing tree | Right |
+| 6 | Stone path | Middle |
+
+Unlocks: the way on to **Arcade**, and the song **Token Hearts**.
+Exits: Starlight Club, Arcade. Friend here: Plum (cat).
+
+## 17. Arcade (6 to find, level 8)
+| # | Tap | Where |
+|---|---|---|
+| 1 | High-score machine | Far left |
+| 2 | Racing cabinets | Left |
+| 3 | Claw machine | Middle |
+| 4 | Token machine | Middle |
+| 5 | Prize counter | Far right |
+| 6 | Dance cabinet | Right |
+
+Unlocks: the way on to **The Hearth**, and the song **Open Mic**.
+Exits: Lantern Street, The Hearth. Friend here: Gizmo (hamster).
+
+## 18. The Hearth (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Fireplace | Left |
+| 2 | Open-mic stage | Middle |
+| 3 | Photo wall | Right (high up) |
+| 4 | Sign-up sheet | Right |
+| 5 | The bar | Far right |
+| 6 | Rainy window | Far left (high up) |
+
+Unlocks: the way on to **Old Bun's Bakery**, and the song **Warm Loaves**.
+Exits: Arcade, Bakery. Friend here: Barley (dog).
+
+## 19. Old Bun's Bakery (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Brick oven | Far left |
+| 2 | Bread racks | Left |
+| 3 | Pastry case | Middle |
+| 4 | Kneading table | Right |
+| 5 | Opening-day photo | Middle (high up) |
+| 6 | Flour sacks | Far right |
+
+Unlocks: the way on to **Mochi's Garden**, and the song **Bloom**.
+Exits: The Hearth, Mochi's Garden. Friend here: nobody lives here, but friends drop by.
+
+## 20. Mochi's Garden (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Garden gate | Far left |
+| 2 | Rose arch | Middle |
+| 3 | Flower beds | Middle |
+| 4 | Beehive | Left |
+| 5 | Bird bath | Middle |
+| 6 | Greenhouse | Right |
+
+Unlocks: the way on to **Playground**, and the song **Swing Set**.
+Exits: Bakery, Playground. Friend here: nobody lives here, but friends drop by.
+
+## 21. Playground (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Swings | Left |
+| 2 | Slide | Middle |
+| 3 | Chalk drawing | Middle |
+| 4 | Sandbox | Right |
+| 5 | See-saw | Right |
+| 6 | Monkey bars | Right |
+
+Unlocks: the way on to **Basketball Court**, and the song **Free Throw**.
+Exits: Mochi's Garden, Basketball Court. Friend here: Dot and Dash (bunny).
+
+## 22. Basketball Court (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Hoop | Middle (high up) |
+| 2 | Chalk tally | Middle |
+| 3 | Bleachers | Far right |
+| 4 | Ball rack | Far right |
+| 5 | Streetlight | Left |
+| 6 | Water fountain | Left |
+
+Unlocks: the way on to **Pond**, and the song **Lily Pads**.
+Exits: Playground, Pond. Friend here: Hops (bunny).
+
+## 23. Pond (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Dock | Middle |
+| 2 | Lily pads | Left |
+| 3 | Reeds | Far left |
+| 4 | Willow tree | Right |
+| 5 | Stepping stones | Left |
+| 6 | Paper boat | Far right |
+
+Unlocks: the way on to **Forest**, and the song **Fern Light**.
+Exits: Basketball Court, Forest. Friend here: Willow (panda).
+
+## 24. Forest (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Carved tree | Left |
+| 2 | Fox den | Right |
+| 3 | Fallen log | Middle |
+| 4 | Mushrooms | Left |
+| 5 | Old tracks | Middle |
+| 6 | Ferns | Middle |
+
+Unlocks: the way on to **Rock Cave**, and the song **Echo**.
+Exits: Pond, Rock Cave. Friend here: Moss (fox).
+
+## 25. Rock Cave (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Crystals | Left |
+| 2 | Scratched wall | Middle |
+| 3 | Underground pool | Middle |
+| 4 | Stalactites | Middle (high up) |
+| 5 | Cave mouth | Far left |
+| 6 | Old campfire | Far right |
+
+Unlocks: the way on to **Harbour**, and the song **Harbour Lights**.
+Exits: Forest, Harbour. Friend here: nobody lives here, but friends drop by.
+
+## 26. Harbour (6 to find, level 9)
+| # | Tap | Where |
+|---|---|---|
+| 1 | Little cottage | Far left |
+| 2 | Pier | Middle |
+| 3 | Boats | Middle |
+| 4 | Crates | Right |
+| 5 | Ferry | Far right |
+| 6 | Far lighthouse | Far right |
+
+The hilltop stairs on the right climb to the Rooftop (CritterBox Plus).
+Exits: Rock Cave, Hilltop stairs. Friend here: Captain Kip (dog).
+
 ## Songs
-Rainy Room (from the start), Sunset Town (finish the Bedroom), Café Window (finish Sunset Town),
-Quiet Pages (finish the Café), Firefly Park (finish the Bookshop), Ramen Steam (finish the Park), Roastery Morning
-(finish Ramen Corner), Spin Cycle (finish the Roastery), Crate Digging (finish the Laundry) and Last Train (finish
-Vinyl Den). Plus adds Rooftop Stars, Sea Breeze,
-Snow Day and Midnight Tea. Pick any unlocked song in the Map screen; tapping the radio skips to the next one.
+34 songs, each with its own instruments, beat and background sounds. Free from the start: Rainy Room, Pillow Fort,
+Window Seat, Paper Planes, Slow Bus, Cat Nap and Moon Jelly. Finishing each place unlocks the next place's song:
+Sunset Town, Café Window, Quiet Pages, Firefly Park, Ramen Steam, Roastery Morning, Spin Cycle, Crate Digging, Last Train,
+Skyline Loop, Neon Rain, Mirror Ball, Red Lanterns, Token Hearts, Open Mic, Warm Loaves, Bloom, Swing Set, Free Throw,
+Lily Pads, Fern Light, Echo and Harbour Lights. Plus adds Rooftop Stars, Sea Breeze, Snow Day and Midnight Tea.
+Pick any unlocked song in the Map screen; tapping the radio skips to the next one.
 
 ## The story
-96 collectibles in this build. In the Journal (book icon), "Mochi & Juniper" has a slot for each of its 50 pictures:
-chapters 1 and 2 (pictures 1 to 20) can be found now, and chapters 3 to 5 arrive in later updates. No spoilers here.
+In the Journal (book icon), collections include "Mochi & Juniper", Clover's letters (9), the lost tapes (17), lore pages,
+special moments (11), Pebble's letters, Biscuit's logbook, paintings and photos. Idle mode finds them all in story order
+and plays the story as a slow movie. No spoilers here.
