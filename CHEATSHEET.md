@@ -59,7 +59,7 @@ Sparkles here: 12 (3 story pictures, 1 love letter, 1 clue, 4 paintings, 3 photo
 | 5 | Mailbox | Small red box right of the fountain |
 | 6 | Bakery window | Lit windows of the last house on the right |
 
-Unlocks: the right door opens to **Rainy Café**, and the song **Café Window**. The left door goes home.
+Unlocks: the right door opens to **Rainy Café**, and the song **Window Seat**. The left door goes home.
 Sparkles here: 19 (7 story pictures, 1 love letter, 3 of Pebble's letters, 4 paintings, 4 photos).
 
 ## 3. Rainy Café (6 to find, level 3)
@@ -72,7 +72,7 @@ Sparkles here: 19 (7 story pictures, 1 love letter, 3 of Pebble's letters, 4 pai
 | 5 | Coffee machine | Silver machine on the counter, right side |
 | 6 | Cake stand | Cakes on the counter, right of the coffee machine |
 
-Unlocks: the right door opens to the **Bookshop**, and the song **Quiet Pages**.
+Unlocks: the right door opens to the **Bookshop**, and the song **Pillow Fort**.
 Sparkles here: 16 (2 story pictures, 1 love letter, 1 of Pebble's letters, 4 recipe cards, 4 paintings, 4 photos).
 
 ## 4. Bookshop (6 to find, level 4)
@@ -85,7 +85,7 @@ Sparkles here: 16 (2 story pictures, 1 love letter, 1 of Pebble's letters, 4 rec
 | 5 | Book stacks | Piles of books on the floor, right of the chair |
 | 6 | Poetry shelf | Tall shelf on the far right |
 
-Unlocks: the right door opens to **Firefly Park**, and the song **Firefly Park**.
+Unlocks: the right door opens to **Firefly Park**, and the song **Cat Nap**.
 Sparkles here: 13 (1 story picture, 1 love letter, 3 of Bao's clues, 4 paintings, 4 photos).
 
 ## 5. Firefly Park (6 to find, level 5)
@@ -136,7 +136,7 @@ Unlocks: the right door opens to **Night Laundry**, and the song **Spin Cycle**.
 | 5 | Folding table | Table with towels under the window |
 | 6 | Snack machine | Red machine on the far right |
 
-Unlocks: the right door opens to **Vinyl Den**, and the song **Crate Digging**.
+Unlocks: the right door opens to **Vinyl Den**, and the song **Midnight Tea**.
 
 ## 9. Vinyl Den (6 to find, level 7)
 | # | Tap | Where |
@@ -264,7 +264,7 @@ Exits: Lantern Street, The Hearth. Friend here: Gizmo (hamster).
 | 5 | The bar | Far right |
 | 6 | Rainy window | Far left (high up) |
 
-Unlocks: the way on to **Old Bun's Bakery**, and the song **Warm Loaves**.
+Unlocks: the way on to **Old Bun's Bakery**, and the song **Morning Oven**.
 Exits: Arcade, Bakery. Friend here: Barley (dog).
 
 ## 19. Old Bun's Bakery (6 to find, level 9)
@@ -303,7 +303,7 @@ Exits: Bakery, Playground. Friend here: nobody lives here, but friends drop by.
 | 5 | See-saw | Right |
 | 6 | Monkey bars | Right |
 
-Unlocks: the way on to **Basketball Court**, and the song **Free Throw**.
+Unlocks: the way on to **Basketball Court**, and the song **Paper Planes**.
 Exits: Mochi's Garden, Basketball Court. Friend here: Dot and Dash (bunny).
 
 ## 22. Basketball Court (6 to find, level 9)
@@ -372,13 +372,14 @@ The hilltop stairs on the right climb to the Rooftop.
 Exits: Rock Cave, Hilltop stairs. Friend here: Captain Kip (dog).
 
 ## Songs
-34 songs, each with its own instruments, beat and background sounds. Free from the start: Rainy Room, Pillow Fort,
-Window Seat, Paper Planes, Slow Bus, Cat Nap and Moon Jelly. Finishing each place unlocks the next place's song:
-Sunset Town, Café Window, Quiet Pages, Firefly Park, Ramen Steam, Roastery Morning, Spin Cycle, Crate Digging, Last Train,
-Skyline Loop, Neon Rain, Mirror Ball, Red Lanterns, Token Hearts, Open Mic, Warm Loaves, Bloom, Swing Set, Free Throw,
-Lily Pads, Fern Light, Echo, Harbour Lights, Rooftop Stars, Sea Breeze and the later places' songs. Plus adds Zero G,
-Summit Snow, Snow Day and Midnight Tea. From build 27 each place plays its own song, written to match it; turn on
-Shuffle for a new song every 2 minutes, or Loop to keep one song everywhere. Next song skips ahead.
+34 songs, each with its own instruments, beat and background sounds. Rainy Room plays from the start, and finishing each
+place unlocks the next place's song: Sunset Town, Window Seat, Pillow Fort, Cat Nap, Ramen Steam, Roastery Morning, Spin
+Cycle, Midnight Tea, Last Train, Slow Bus, Neon Rain, Mirror Ball, Red Lanterns, Token Hearts, Open Mic, Morning Oven,
+Bloom, Swing Set, Paper Planes, Lily Pads, Fern Light, Echo, Harbour Lights, Rooftop Stars, Sea Breeze and the later
+places' songs (Snow Day plays at Blossom River and Moon Jelly at Dune Camp). Plus adds Zero G and Summit Snow. Each place
+plays its own song; turn on Shuffle for a new song every 2 minutes, or Loop to keep one song everywhere. Next song skips
+ahead. (V3 songs, Dec 15: eight of the old place songs were swapped for the radio songs Braden liked, and Old Bun's
+Bakery got a new song, Morning Oven.)
 
 ## The story
 In the Journal (book icon), collections include "Mochi & Juniper", Clover's letters (9), the lost tapes (17), lore pages,
