@@ -72,7 +72,7 @@ Sparkles here: 19 (7 story pictures, 1 love letter, 3 of Pebble's letters, 4 pai
 | 5 | Coffee machine | Silver machine on the counter, right side |
 | 6 | Cake stand | Cakes on the counter, right of the coffee machine |
 
-Unlocks: the right door opens to the **Bookshop**, and the song **Pillow Fort**.
+Unlocks: the right door opens to the **Bookshop**, and the song **Reading Nook**.
 Sparkles here: 16 (2 story pictures, 1 love letter, 1 of Pebble's letters, 4 recipe cards, 4 paintings, 4 photos).
 
 ## 4. Bookshop (6 to find, level 4)
@@ -85,7 +85,7 @@ Sparkles here: 16 (2 story pictures, 1 love letter, 1 of Pebble's letters, 4 rec
 | 5 | Book stacks | Piles of books on the floor, right of the chair |
 | 6 | Poetry shelf | Tall shelf on the far right |
 
-Unlocks: the right door opens to **Firefly Park**, and the song **Cat Nap**.
+Unlocks: the right door opens to **Firefly Park**, and the song **Firefly Lullaby**.
 Sparkles here: 13 (1 story picture, 1 love letter, 3 of Bao's clues, 4 paintings, 4 photos).
 
 ## 5. Firefly Park (6 to find, level 5)
@@ -136,7 +136,7 @@ Unlocks: the right door opens to **Night Laundry**, and the song **Spin Cycle**.
 | 5 | Folding table | Table with towels under the window |
 | 6 | Snack machine | Red machine on the far right |
 
-Unlocks: the right door opens to **Vinyl Den**, and the song **Midnight Tea**.
+Unlocks: the right door opens to **Vinyl Den**, and the song **Needle Drop**.
 
 ## 9. Vinyl Den (6 to find, level 7)
 | # | Tap | Where |
@@ -251,7 +251,7 @@ Exits: Starlight Club, Arcade. Friend here: Plum (cat).
 | 5 | Prize counter | Far right |
 | 6 | Dance cabinet | Right |
 
-Unlocks: the way on to **The Hearth**, and the song **Open Mic**.
+Unlocks: the way on to **The Hearth**, and the song **Hearthside**.
 Exits: Lantern Street, The Hearth. Friend here: Gizmo (hamster).
 
 ## 18. The Hearth (6 to find, level 9)
@@ -303,7 +303,7 @@ Exits: Bakery, Playground. Friend here: nobody lives here, but friends drop by.
 | 5 | See-saw | Right |
 | 6 | Monkey bars | Right |
 
-Unlocks: the way on to **Basketball Court**, and the song **Paper Planes**.
+Unlocks: the way on to **Basketball Court**, and the song **Fast Break**.
 Exits: Mochi's Garden, Basketball Court. Friend here: Dot and Dash (bunny).
 
 ## 22. Basketball Court (6 to find, level 9)
@@ -342,7 +342,7 @@ Exits: Basketball Court, Forest. Friend here: Willow (panda).
 | 5 | Old tracks | Middle |
 | 6 | Ferns | Middle |
 
-Unlocks: the way on to **Rock Cave**, and the song **Echo**.
+Unlocks: the way on to **Rock Cave**, and the song **Cave Echo**.
 Exits: Pond, Rock Cave. Friend here: Moss (fox).
 
 ## 25. Rock Cave (6 to find, level 9)
@@ -373,10 +373,10 @@ Exits: Rock Cave, Hilltop stairs. Friend here: Captain Kip (dog).
 
 ## Songs
 34 songs, each with its own instruments, beat and background sounds. Rainy Room plays from the start, and finishing each
-place unlocks the next place's song: Sunset Town, Window Seat, Pillow Fort, Cat Nap, Ramen Steam, Roastery Morning, Spin
-Cycle, Midnight Tea, Last Train, Slow Bus, Neon Rain, Mirror Ball, Red Lanterns, Token Hearts, Open Mic, Morning Oven,
-Bloom, Swing Set, Paper Planes, Lily Pads, Fern Light, Echo, Harbour Lights, Rooftop Stars, Sea Breeze and the later
-places' songs (Snow Day plays at Blossom River and Moon Jelly at Dune Camp). Plus adds Zero G and Summit Snow. Each place
+place unlocks the next place's song: Sunset Town, Window Seat, Reading Nook, Firefly Lullaby, Ramen Steam, Roastery Morning, Spin
+Cycle, Needle Drop, Last Train, Skyline Drift, Neon Rain, Mirror Ball, Red Lanterns, Token Hearts, Hearthside, Morning Oven,
+Bloom, Swing Set, Fast Break, Lily Pads, Fern Light, Cave Echo, Harbour Lights, Rooftop Stars, Sea Breeze and the later
+places' songs (Petal Stream plays at Blossom River and Desert Moon at Dune Camp). Plus adds Zero G and Summit Snow. Each place
 plays its own song; turn on Shuffle for a new song every 2 minutes, or Loop to keep one song everywhere. Next song skips
 ahead. (V3 songs, Dec 15: eight of the old place songs were swapped for the radio songs Braden liked, and Old Bun's
 Bakery got a new song, Morning Oven.)
