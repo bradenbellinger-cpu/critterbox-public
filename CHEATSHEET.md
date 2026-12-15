@@ -11,7 +11,8 @@ Taken from the app's code, so it matches the game exactly. The sparkle counts in
   The free path is Bedroom → Sunset Town → Rainy Café → Bookshop → Firefly Park → Ramen Corner → Bean Roastery →
   Night Laundry → Vinyl Den → Rainy Station → Skyline Car → Neon Alley → Starlight Club → Lantern Street → Arcade →
   The Hearth → Old Bun's Bakery → Mochi's Garden → Playground → Basketball Court → Pond → Forest → Rock Cave → Harbour.
-  The Rooftop and the Seaside are CritterBox Plus maps.
+  → Rooftop → Seaside → Autumn Trail → Blossom River → Treehouse → Rainy Bus Stop → Dune Camp. From build 27 the two last places,
+  the Space Station and Snowpeak, are the CritterBox Plus maps, and the Rooftop and the Seaside are free.
 - **Story mode** (button under the header): from build 15 it plays a slow movie. Your pet walks the world on its own,
   finds every hidden thing and sparkle in story order, and each find shows on screen for about 10 seconds (tap the card to
   open it). Short scenes with title cards and friends play between finds. The whole story takes about 30 hours of idle
@@ -161,7 +162,7 @@ The Last train now leads into the **Skyline Car**. The stairs on the left go bac
 From build 15, the places from Ramen Corner on hold Clover's letters, lost tapes, lore pages and special finds.
 Story mode finds them all in story order.
 
-## 11. Rooftop (CritterBox Plus, 5 to find, level 3)
+## 11. Rooftop (free from build 27, after the Harbour)
 | # | Tap | Where |
 |---|---|---|
 | 1 | Water tower | Wooden tower on the far left |
@@ -173,7 +174,7 @@ Story mode finds them all in story order.
 From build 15 you reach it by the hilltop stairs at the Harbour, and the door on the left goes back there; the
 stairs at the far right lead down to the Seaside. Sparkles here: 7 (4 paintings, 3 photos).
 
-## 12. Seaside (CritterBox Plus, 7 to find, level 4)
+## 12. Seaside (free from build 27, after the Rooftop)
 | # | Tap | Where |
 |---|---|---|
 | 1 | Beach hut | Striped hut on the left |
@@ -365,7 +366,7 @@ Exits: Forest, Harbour. Friend here: nobody lives here, but friends drop by.
 | 5 | Ferry | Far right |
 | 6 | Far lighthouse | Far right |
 
-The hilltop stairs on the right climb to the Rooftop (CritterBox Plus).
+The hilltop stairs on the right climb to the Rooftop.
 Exits: Rock Cave, Hilltop stairs. Friend here: Captain Kip (dog).
 
 ## Songs
@@ -373,8 +374,9 @@ Exits: Rock Cave, Hilltop stairs. Friend here: Captain Kip (dog).
 Window Seat, Paper Planes, Slow Bus, Cat Nap and Moon Jelly. Finishing each place unlocks the next place's song:
 Sunset Town, Café Window, Quiet Pages, Firefly Park, Ramen Steam, Roastery Morning, Spin Cycle, Crate Digging, Last Train,
 Skyline Loop, Neon Rain, Mirror Ball, Red Lanterns, Token Hearts, Open Mic, Warm Loaves, Bloom, Swing Set, Free Throw,
-Lily Pads, Fern Light, Echo and Harbour Lights. Plus adds Rooftop Stars, Sea Breeze, Snow Day and Midnight Tea.
-Pick any unlocked song in the Map screen; tapping the radio skips to the next one.
+Lily Pads, Fern Light, Echo, Harbour Lights, Rooftop Stars, Sea Breeze and the later places' songs. Plus adds Zero G,
+Summit Snow, Snow Day and Midnight Tea. From build 27 each place plays its own song, written to match it; turn on
+Shuffle for a new song every 2 minutes, or Loop to keep one song everywhere. Next song skips ahead.
 
 ## The story
 In the Journal (book icon), collections include "Mochi & Juniper", Clover's letters (9), the lost tapes (17), lore pages,
