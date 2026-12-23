@@ -16,5 +16,5 @@ The look matches the app: lofi night-room colours and the Pixelify Sans pixel fo
 | `screen-home.png`, `screen-adopt.png` | Screenshots from the app's own UI test |
 | `PixelifySans.ttf`, `PixelifySans-OFL.txt` | Pixelify Sans font, SIL Open Font License 1.1 (free for commercial use) |
 
-The source of these pages lives in the private `critterpals-app` repo (`website/` folder); this repo holds the
+The source of these pages lives in the private `critterbox-app` repo (`website/` folder); this repo holds the
 published copy. Contact: see support.html.
