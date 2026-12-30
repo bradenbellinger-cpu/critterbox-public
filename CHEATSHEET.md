@@ -15,6 +15,7 @@ Taken from the app's code, so it matches the game exactly. The sparkle counts in
   the Space Station and Snowpeak, are the Critter Pals Plus maps, and the Rooftop and the Seaside are free. From build 28
   the doors follow this order too (Harbour → hilltop stairs → Rooftop → stairs → Seaside → Autumn Trail), and the story
   plays in it. From build 212 the Space Station, Snowpeak and The Last Stop are the paid ending: the free story stops after Chapter 18.
+  From build 213 one purchase, The Last Stop, is the only way to open any of the three; Plus has no maps.
 - **Story mode** (button under the header): from build 15 it plays a slow movie. Your pet walks the world on its own,
   finds every hidden thing and sparkle in story order, and each find shows on screen for about 10 seconds (tap the card to
   open it). Short scenes with title cards and friends play between finds. The whole story takes about 30 hours of idle
@@ -376,7 +377,7 @@ Exits: Rock Cave, Hilltop stairs. Friend here: Captain Kip (dog).
 place unlocks the next place's song: Sunset Town, Window Seat, Reading Nook, Firefly Lullaby, Ramen Steam, Roastery Morning, Spin
 Cycle, Needle Drop, Last Train, Skyline Drift, Neon Rain, Mirror Ball, Red Lanterns, Token Hearts, Hearthside, Morning Oven,
 Bloom, Swing Set, Fast Break, Lily Pads, Fern Light, Cave Echo, Harbour Lights, Rooftop Stars, Sea Breeze and the later
-places' songs (Petal Stream plays at Blossom River and Desert Moon at Dune Camp). Plus adds Zero G and Summit Snow. Each place
+places' songs (Petal Stream plays at Blossom River and Desert Moon at Dune Camp). The Last Stop adds Zero G and Summit Snow. Each place
 plays its own song; turn on Shuffle for a new song every 2 minutes, or Loop to keep one song everywhere. Next song skips
 ahead. (V3 songs, Dec 15: eight of the old place songs were swapped for the radio songs Braden liked, and Old Bun's
 Bakery got a new song, Morning Oven.)
