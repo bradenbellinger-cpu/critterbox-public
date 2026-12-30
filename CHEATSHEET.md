@@ -14,7 +14,7 @@ Taken from the app's code, so it matches the game exactly. The sparkle counts in
   → Rooftop → Seaside → Autumn Trail → Blossom River → Treehouse → Rainy Bus Stop → Dune Camp. From build 27 the two last places,
   the Space Station and Snowpeak, are the Critter Pals Plus maps, and the Rooftop and the Seaside are free. From build 28
   the doors follow this order too (Harbour → hilltop stairs → Rooftop → stairs → Seaside → Autumn Trail), and the story
-  plays in it: the free story ends after Chapter 19, and Chapter 20 on the Space Station and Snowpeak is the paid part.
+  plays in it. From build 212 the Space Station, Snowpeak and The Last Stop are the paid ending: the free story stops after Chapter 18.
 - **Story mode** (button under the header): from build 15 it plays a slow movie. Your pet walks the world on its own,
   finds every hidden thing and sparkle in story order, and each find shows on screen for about 10 seconds (tap the card to
   open it). Short scenes with title cards and friends play between finds. The whole story takes about 30 hours of idle
