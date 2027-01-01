@@ -1,4 +1,4 @@
-# Critter Pals cheat sheet
+# Critterbox cheat sheet
 
 Where to find every thing in every map. It is taken from the game itself, so it matches what you see.
 
@@ -10,7 +10,7 @@ Where to find every thing in every map. It is taken from the game itself, so it 
   below in order.
 - **What's free:** the first 31 maps, their songs, and Chapters 1 to 18 of the story. One purchase, **The Last Stop**,
   unlocks the last three maps (the Space Station, Snowpeak and The Last Stop), their songs and the end of the story.
-  Critter Pals Plus is separate and has no maps.
+  Critterbox Plus is separate and has no maps.
 - **Story mode** (button under the header) plays the story as a slow movie. Your pet walks the world on its own and finds
   the hidden things and sparkles in story order, with short scenes and friends in between. It picks up where it left off
   and keeps the screen on, so you can leave it running while you work or study. Tap it again to pause.
